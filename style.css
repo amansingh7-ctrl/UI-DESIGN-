@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(226, 223, 223);
+}
+#nav{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    background-color: rgb(186, 190, 194);
+}
+    #nav h4{
+        font-size: 20px;
+        
+    }
+    #nav i{
+        background-color: black;
+        color: white;
+        font-size: 20px;
+        padding: 10px;
+        border-radius: 50%;
+    }
+    #center{
+        width: 100%;
+        padding: 10px 50px;
+    }
+    #center h1{
+        font-size: 4.1vw;
+        font-weight: 500;
+        line-height: 80px;
+    }
+    #center-in{
+        width: 100%;
+        margin-top: 0px;
+        display: flex;
+        justify-content: space-between;
+    }
+    #center-in p{
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 32px;
+        }
+        #right{
+            width: 20%;
+        }
+        .elem{
+            padding: 10px 0;
+            border-top: 2px solid black;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .elem i{
+            font-size: 25px;
+            font-weight: 500;
+            opacity: 0;
+        }
+        .elem a{
+            color: black;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 20px;
+        }
+        .elem:hover i{
+            opacity: 1;
+        }
+        .elem:hover{
+            background-color: grey;
+        }
+        .elem:hover a{
+            text-decoration: underline;
+        }
+        #bottom{
+            height: 60%;
+            width: 100%;
+            background-image: url(https://media.istockphoto.com/id/1317446149/photo/happy-young-african-american-woman-smiling-with-arms-crossed-and-looking-away-against-white.jpg?s=1024x1024&w=is&k=20&c=gAiYM0HupqARPPMCdCvWmBKDtXkoRjZKD74i6yI9vk0=);
+            background-size: cover;
+            background-position: 0 10%;
+        }
+        @media(max-width:600px){
+            #main{
+                height: 100%;
+                width: 100%;
+                background-color: rgb(204, 198, 198);
+            }
+            #nav{
+                height: 38px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                gap: 12px;
+                background-color: rgb(179, 181, 184);
+            }
+                #nav h4{
+                    font-size: 12px;
+                    
+                }
+                #nav i{
+                    background-color: black;
+                    color: white;
+                    font-size: 15px;
+                    padding: 4px;
+                    border-radius: 50%;
+                }
+                #center{
+                    width: 100%;
+                    padding: 10px 12px;
+                }
+                #center h1{
+                    font-size: 12vw;
+                    font-weight: 500;
+                    line-height: 35px;
+                }
+                #center-in{
+                    width: 100%;
+                    margin-top: 10px;
+                    display: flex;
+                    justify-content: space-between;
+                    flex-direction: column;
+                }
+                #center-in p{
+                    font-size: 10px;
+                    font-weight: 600;
+                    line-height: 18px;
+                    }
+                    #right{
+                        width: 40%;
+                        padding: 20px 0;
+                    }
+                    .elem{
+                        padding: 2px 0;
+                        border-top: 1px solid black;
+                        display: flex;
+                        width: 85vw;
+                    }
+                    .elem i{
+                        font-size: 25px;
+                        font-weight: 500;
+                        opacity: 0;
+                    }
+                    .elem a{
+                        color: black;
+                        text-decoration: none;
+                        font-weight: 600;
+                        font-size: 12px;
+                        line-height: 2px;
+                    }
+                    .elem:hover i{
+                        opacity: 1;
+                    }
+                    .elem:hover{
+                        background-color: rgb(182, 175, 175);
+                    }
+                    .elem:hover a{
+                        text-decoration: underline;
+                        cursor: pointer;
+                    }
+                    #bottom{
+                        height: 50%;
+                        width: 100%;
+                        background-image: url(https://media.istockphoto.com/id/1317446149/photo/happy-young-african-american-woman-smiling-with-arms-crossed-and-looking-away-against-white.jpg?s=1024x1024&w=is&k=20&c=gAiYM0HupqARPPMCdCvWmBKDtXkoRjZKD74i6yI9vk0=);
+                        background-size: cover;
+                        background-position: center;
+                        bottom: 20px;
+                    }
+        }
